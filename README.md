@@ -32,10 +32,15 @@ Portal berita berbasis Laravel 10, Blade, Tailwind CSS, dan MySQL. Semua halaman
    DB_USERNAME=root
    DB_PASSWORD=
    ```
-4. Jalankan migrasi, seeder, dan storage link:
+4. Siapkan database (pilih salah satu):
+   - **Import file SQL langsung**: buat database `ruang_berita`, lalu import file [`database/ruang_berita.sql`](database/ruang_berita.sql) via phpMyAdmin / HeidiSQL / MySQL CLI.
+   - **Atau via Artisan**:
+     ```bash
+     php artisan migrate --seed
+     ```
+   Lalu buat storage link:
    ```bash
    php artisan storage:link
-   php artisan migrate --seed
    ```
 5. Jalankan server:
    ```bash
